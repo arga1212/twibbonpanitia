@@ -175,27 +175,7 @@ const App = () => {
         <div className="card caption-card">
           <h2>📋 Caption</h2>
           <div className="caption-box">
-            <p>💫 I'm ready to find direction and become better with LDKS SMK Telkom Sidoarjo 2025! 💫</p>
-            <br/>
-            
-            <p>Halo teman-teman 👋🏻<br/>
-            Perkenalkan, saya <b>[Nama kamu]</b> dari <b>[Organisasi Kamu]</b> selaku Peserta LDKS SMK Telkom Sidoarjo siap menjalani rangkaian kegiatan LDKS dengan penuh semangat, disiplin, dan aktif. Saya siap belajar, berproses, dan tumbuh menjadi pribadi yang lebih tangguh dan bertanggung jawab.</p>
-            <br/>
-            
-            <p>⏳Motto Hidup<br/>
-            <b>[Isi dengan motto kamu]</b></p>
-            <br/>
-            
-            <blockquote className="quote">"From Inspiration to Transformation"</blockquote>
-            
-            <p>See you at LDKS SMK Telkom Sidoarjo 2025 👀</p>
-            <br/>
-            
-            {/* Bagian Tag & Hashtag */}
-            <p style={{color: '#c8102e', fontWeight: 'bold', fontSize: '0.85rem'}}>
-                @smktelkomsda @osis.smktelkomsda @mpk.smktelkomsda<br/>
-                #LDKS2025 #LDKSKOMDA2025 #Leadership
-            </p>
+            <p>panitia gausah caption</p>
           </div>
           
           <button 
